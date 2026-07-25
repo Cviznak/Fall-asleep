@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bcjvxo0eax1wg"]
+
+[ext_resource type="Script" uid="uid://brxumclef3704" path="res://scripts/game.gd" id="1_yqjtg"]
+[ext_resource type="Texture2D" uid="uid://be4ip5kyjv3h1" path="res://assets/sheeep.png" id="2_yqjtg"]
+
+[node name="Game" type="Node2D" unique_id=1754425513 node_paths=PackedStringArray("musicPlayer", "winImage")]
+script = ExtResource("1_yqjtg")
+musicPlayer = NodePath("Music")
+winImage = NodePath("TextureRect")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=263355619]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=378798084]
+offset_top = -31.0
+offset_right = 1154.0
+offset_bottom = 705.0
+mouse_filter = 2
+texture = ExtResource("2_yqjtg")
+expand_mode = 1

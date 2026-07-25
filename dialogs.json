@@ -1,0 +1,109 @@
+[
+	[
+		[
+			{"character": "Me", "line": "I wish I could fall asleep…", "back": "res://assets/bed.png", "anim": "me-sad"},
+			{"character": "Fairy", "line": "Want to fall asleep?", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "That’s actually quite easy!", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Fairy", "line": "Just count sheep.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Me", "line": "Sheep?", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Fairy", "line": "Yes!", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Sheep", "line": "Baaa~", "back": "res://assets/bed.png", "anim": "sheep"}
+		],
+		[
+			{"character": "Fairy", "line": "I don’t think that’s too hard.", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Fairy", "line": "Try again.", "back": "res://assets/bed.png", "anim": "fairy-neutral"}
+		]
+	], 
+	[
+		[
+			{"character": "Fairy", "line": "Hi again!", "back": "res://assets/bed.png", "anim": "fairy-happy"},	
+			{"character": "Me", "line": "Who are you?", "back": "res://assets/bed.png", "anim": "me-neutral"},	
+			{"character": "Fairy", "line": "Does it matter?", "back": "res://assets/bed.png", "anim": "fairy-neutral"},	
+			{"character": "Fairy", "line": "I am helping you to fall asleep. Isn’t this enough?", "back": "res://assets/bed.png", "anim": "fairy-sad"},	
+			{"character": "Me", "line": "...", "back": "res://assets/bed.png", "anim": "me-sad"},	
+			{"character": "Me", "line": "Why are you doing this?", "back": "res://assets/bed.png", "anim": "me-neutral"},	
+			{"character": "Fairy", "line": "Well, just helping a good friend to sleep, amn’t I?", "back": "res://assets/bed.png", "anim": "fairy-happy"},	
+			{"character": "Me", "line": "Friends? Did we meet before?", "back": "res://assets/bed.png", "anim": "me-neutral"},	
+			{"character": "Fairy", "line": "We might have.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},	
+			{"character": "Fairy", "line": "It’s time for you to sleep.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},	
+			{"character": "Fairy", "line": "Friend.", "back": "res://assets/bed.png", "anim": "fairy-angry"}	
+		],
+		[
+			{"character": "Fairy", "line": "As a good friend I will give you advice.", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Fairy", "line": "Not everything that’s fluffy is a sheep", "back": "res://assets/bed.png", "anim": "fairy-sad"},
+			{"character": "Fairy", "line": "Now, try again.", "back": "res://assets/bed.png", "anim": "fairy-neutral"}
+		]
+	],
+	[
+		[
+			{"character": "Me", "line": "Are you here?", "back": "res://assets/bed.png", "anim": "me-sad"},
+			{"character": "Fairy", "line": "Of course I am.", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Fairy", "line": "Do you think I would leave you here all alone?", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "In this dark-dark room?", "back": "res://assets/bed.png", "anim": "fairy-sad"},
+			{"character": "Me", "line": "…", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Me", "line": "You are suspicious, you know?", "back": "res://assets/bed.png", "anim": "me-angry"},
+			{"character": "Fairy", "line": "Really?", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Fairy", "line": "Do you know what happened to the curious lamb?", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "I don’t think you’ll like the answer.", "back": "res://assets/bed.png", "anim": "fairy-sad"},
+			{"character": "Fairy", "line": "Don’t be that lamb. Sleep.", "back": "res://assets/bed.png", "anim": "fairy-neutral"}
+		],
+		[
+			{"character": "Fairy", "line": "I am starting to doubt my choice.", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Me", "line": "Your choice?", "back": "res://assets/bed.png", "anim": "me-angry"},
+			{"character": "Fairy", "line": "Nothing, my little lamb.", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Fairy", "line": "You can always try again, don’t you?", "back": "res://assets/bed.png", "anim": "fairy-neutral"}
+		]
+	],
+	[
+		[
+			{"character": "Me", "line": "What happens to the sheep I skip?", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Fairy", "line": "The only thing you should care about is that it won’t happen to you.", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Me", "line": "How do you know?", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Fairy", "line": "Well, I am the one deciding that.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "And we are such great friends, aren’t we?", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Me", "line": "...", "back": "res://assets/bed.png", "anim": "me-angry"},
+			{"character": "Me", "line": "Then… Does it happen to someone else??", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Fairy", "line": "Why do you care about others?", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Fairy", "line": "That’s not about them.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "That’s about you and me.", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Fairy", "line": "Sweet dreams~?", "back": "res://assets/bed.png", "anim": "fairy-happy"}
+		],
+		[
+			{"character": "Fairy", "line": "Shear up!", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Fairy", "line": "You did great before. You can do it now.", "back": "res://assets/bed.png", "anim": "fairy-sad"},
+			{"character": "Fairy", "line": "Let’s try again.", "back": "res://assets/bed.png", "anim": "fairy-neutral"}
+		]
+	],
+	[
+		[
+			{"character": "Fairy", "line": "That’s quite exciting!", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Me", "line": "What?", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Fairy", "line": "You know, falling asleep, all this humans’ stuff.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Me", "line": "I am the one falling asleep.", "back": "res://assets/bed.png", "anim": "me-angry"},
+			{"character": "Me", "line": "What do you get from that?", "back": "res://assets/bed.png", "anim": "me-angry"},
+			{"character": "Fairy", "line": "Don’t you think that you’re asking way too many questions?", "back": "res://assets/bed.png", "anim": "fairy-sad"},
+			{"character": "Fairy", "line": "Just sleep.?", "back": "res://assets/bed.png", "anim": "fairy-neutral"}
+		],
+		[
+			{"character": "Fairy", "line": "NO! Do it again.", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Fairy", "line": "We are so close!", "back": "res://assets/bed.png", "anim": "fairy-angry"},
+			{"character": "Me", "line": "Close to what?", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Fairy", "line": "…", "back": "res://assets/bed.png", "anim": "fairy-sad"},
+			{"character": "Fairy", "line": "I mean, you are so close to falling asleep of course.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "Hah", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "Anyway. Try again.", "back": "res://assets/bed.png", "anim": "fairy-neutral"}
+		]
+	],
+	[
+		[
+			{"character": "Fairy", "line": "It’s been 5 days, ha?", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Fairy", "line": "I think that’s enough.", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Me", "line": "Enough?", "back": "res://assets/bed.png", "anim": "me-neutral"},
+			{"character": "Me", "line": "What do you mean by that?", "back": "res://assets/bed.png", "anim": "me-angry"},
+			{"character": "Fairy", "line": "That’s enough sheep.", "back": "res://assets/bed.png", "anim": "fairy-happy"},
+			{"character": "Fairy", "line": "You don’t need to count them anymore.", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "…", "back": "res://assets/bed.png", "anim": "fairy-neutral"},
+			{"character": "Fairy", "line": "Good night.", "back": "res://assets/bed.png", "anim": "fairy-happy"}
+		]
+	]
+]

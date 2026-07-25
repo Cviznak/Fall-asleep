@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bymtws4yn4wru"]
+
+[ext_resource type="Script" uid="uid://b76ci2dfiplrf" path="res://scripts/nomusic.gd" id="1_cv1dl"]
+
+[node name="nomusic" type="Node2D" unique_id=206963477 node_paths=PackedStringArray("nobutton")]
+z_index = 10
+script = ExtResource("1_cv1dl")
+nobutton = NodePath("Button")
+
+[node name="Button" type="Button" parent="." unique_id=808495881]
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 72.0
+offset_bottom = 72.0
+expand_icon = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,294 @@
+[gd_scene format=3 uid="uid://bbtb2y5gp0053"]
+
+[ext_resource type="Script" uid="uid://bjgckjhcomibs" path="res://scripts/sheep.gd" id="1_n54i3"]
+[ext_resource type="Texture2D" uid="uid://dj0k6lw8m4dyj" path="res://assets/kingdomback.png" id="2_vrdyb"]
+[ext_resource type="Texture2D" uid="uid://c2k5c26wb183d" path="res://assets/fence.png" id="3_vbo3h"]
+[ext_resource type="Texture2D" uid="uid://c7vigtdfsgbd0" path="res://assets/sprites_notsheep.png" id="4_vrdyb"]
+[ext_resource type="Texture2D" uid="uid://cjuvme52b6vcw" path="res://assets/sprites_sheep.png" id="5_vbo3h"]
+[ext_resource type="Script" uid="uid://3mi5qv4uvrff" path="res://scripts/sheep_scprite.gd" id="6_vrdyb"]
+[ext_resource type="AudioStream" uid="uid://d2bcxmxmhu2ev" path="res://sound/clic.mp3" id="7_vbo3h"]
+[ext_resource type="PackedScene" uid="uid://bymtws4yn4wru" path="res://scenes/nomusic.tscn" id="8_5g05w"]
+
+[sub_resource type="Theme" id="Theme_gw4f6"]
+default_font_size = 48
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5g05w"]
+atlas = ExtResource("4_vrdyb")
+region = Rect2(425, 0, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s32ju"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(850, 283, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4uhln"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(0, 283, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujskf"]
+atlas = ExtResource("4_vrdyb")
+region = Rect2(850, 283, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ycxms"]
+atlas = ExtResource("4_vrdyb")
+region = Rect2(0, 283, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkjkd"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(425, 566, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jjfva"]
+atlas = ExtResource("4_vrdyb")
+region = Rect2(850, 0, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4apx6"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(850, 566, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pt82y"]
+atlas = ExtResource("4_vrdyb")
+region = Rect2(425, 283, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xfjls"]
+atlas = ExtResource("4_vrdyb")
+region = Rect2(0, 566, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ng2ir"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(0, 0, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ko1ih"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(850, 0, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_la446"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(425, 0, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_irwnx"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(425, 283, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tdv2"]
+atlas = ExtResource("5_vbo3h")
+region = Rect2(0, 566, 425, 283)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4i8e2"]
+atlas = ExtResource("4_vrdyb")
+region = Rect2(0, 0, 425, 283)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vbo3h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5g05w")
+}],
+"loop": true,
+"name": &"alpaca_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s32ju")
+}],
+"loop": true,
+"name": &"bat_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4uhln")
+}],
+"loop": true,
+"name": &"black_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujskf")
+}],
+"loop": true,
+"name": &"cup_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ycxms")
+}],
+"loop": true,
+"name": &"dog_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wkjkd")
+}],
+"loop": true,
+"name": &"fancy_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jjfva")
+}],
+"loop": true,
+"name": &"goated_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4apx6")
+}],
+"loop": true,
+"name": &"gray_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pt82y")
+}],
+"loop": true,
+"name": &"pig_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xfjls")
+}],
+"loop": true,
+"name": &"prince_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ng2ir")
+}],
+"loop": true,
+"name": &"sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ko1ih")
+}],
+"loop": true,
+"name": &"sheep_little",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_la446")
+}],
+"loop": true,
+"name": &"sheep_rocker",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_irwnx")
+}],
+"loop": true,
+"name": &"super_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tdv2")
+}],
+"loop": true,
+"name": &"uni_sheep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4i8e2")
+}],
+"loop": true,
+"name": &"wolf_sheep",
+"speed": 5.0
+}]
+
+[node name="Sheep" type="Node2D" unique_id=396282347 node_paths=PackedStringArray("sheepLeft", "countdownLabel", "nightLabel", "Sheep", "click")]
+script = ExtResource("1_n54i3")
+sheepLeft = NodePath("Fontsand/SheepLeft")
+countdownLabel = NodePath("Fontsand/Countdown")
+nightLabel = NodePath("Fontsand/Night")
+Sheep = NodePath("Sheep")
+click = NodePath("click")
+
+[node name="Background" type="TextureRect" parent="." unique_id=731215661]
+offset_right = 1149.0
+offset_bottom = 649.0
+texture = ExtResource("2_vrdyb")
+expand_mode = 1
+
+[node name="Fontsand" type="Control" parent="." unique_id=288336722]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1151.0
+offset_bottom = 648.0
+theme = SubResource("Theme_gw4f6")
+
+[node name="SheepLeft" type="Label" parent="Fontsand" unique_id=295461105]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 20.0
+offset_right = 768.0
+offset_bottom = 87.0
+theme_override_colors/font_color = Color(0.46229059, 0.46229059, 0.46229059, 1)
+text = "0 SHEEP LEFT"
+
+[node name="Countdown" type="Label" parent="Fontsand" unique_id=574542745]
+layout_mode = 0
+offset_left = 1002.0
+offset_top = 23.0
+offset_right = 1125.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(0.44291076, 0.44291076, 0.44291073, 1)
+text = "05:00"
+
+[node name="Night" type="Label" parent="Fontsand" unique_id=873889021]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 552.0
+offset_right = 195.0
+offset_bottom = 619.0
+theme_override_colors/font_color = Color(0.42365062, 0.42365065, 0.42365062, 1)
+text = "Night 1"
+
+[node name="NotSheep" type="Button" parent="Fontsand" unique_id=1611790723]
+layout_mode = 0
+offset_left = 695.0
+offset_top = 564.0
+offset_right = 944.0
+offset_bottom = 639.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Not Sheep"
+
+[node name="Sheep" type="Button" parent="Fontsand" unique_id=1708150504]
+layout_mode = 0
+offset_left = 971.0
+offset_top = 564.0
+offset_right = 1121.0
+offset_bottom = 639.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Sheep"
+
+[node name="Fence" type="Sprite2D" parent="." unique_id=1203568842]
+position = Vector2(667.5, 373.25412)
+scale = Vector2(0.75819635, 0.74190974)
+texture = ExtResource("3_vbo3h")
+
+[node name="Sheep" type="AnimatedSprite2D" parent="." unique_id=1464762714]
+position = Vector2(373.00003, 376)
+scale = Vector2(0.84533066, 0.7304483)
+sprite_frames = SubResource("SpriteFrames_vbo3h")
+animation = &"alpaca_sheep"
+script = ExtResource("6_vrdyb")
+
+[node name="click" type="AudioStreamPlayer" parent="." unique_id=357750032]
+stream = ExtResource("7_vbo3h")
+
+[node name="nomusic" parent="." unique_id=206963477 instance=ExtResource("8_5g05w")]
+
+[connection signal="pressed" from="Fontsand/NotSheep" to="." method="_on_not_sheep_pressed"]
+[connection signal="pressed" from="Fontsand/Sheep" to="." method="_on_sheep_pressed"]
